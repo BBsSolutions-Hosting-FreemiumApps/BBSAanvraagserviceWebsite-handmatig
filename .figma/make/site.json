@@ -1,0 +1,10 @@
+{
+  "description": "Helps tradespeople and small businesses capture and manage customer inquiries, respond faster, track results, and estimate the value of better follow-up.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
